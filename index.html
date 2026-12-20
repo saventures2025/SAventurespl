@@ -2,9 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<script>document.documentElement.classList.add('js')</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SA Ventures Private Limited — Premium Spirits Importer &amp; Distributor</title>
-<meta name="description" content="SA Ventures Private Limited imports and distributes premium Scotch whisky, French brandy, vodka, gin and strong lager across Tamil Nadu (TASMAC), Kerala, Puducherry, Oman, UAE and Australia.">
+<meta name="description" content="SA Ventures Private Limited, Chennai: importer and distributor of premium Scotch whisky, French brandy, vodka, gin and strong lager. Authorised TASMAC supplier. Trade enquiries from bars, hotels, retailers and distributors welcome.">
 <link rel="canonical" href="https://saventures.net/">
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -41,6 +42,135 @@
     {"@type": "Brand", "name": "Hunting Lodge"},
     {"@type": "Brand", "name": "Amsterdam Navigator"}
   ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ItemList",
+ "name": "SA Ventures portfolio",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "item": {
+    "@type": "Product",
+    "name": "Maurice Gold 77",
+    "brand": {
+     "@type": "Brand",
+     "name": "Maurice"
+    },
+    "category": "Blended Scotch Whisky",
+    "image": "https://saventures.net/maurice-gold-77.jpg",
+    "description": "40% ABV, 1 L, Scotland"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "item": {
+    "@type": "Product",
+    "name": "Glen Million Reserve",
+    "brand": {
+     "@type": "Brand",
+     "name": "Glen Million"
+    },
+    "category": "Blended Scotch Whisky",
+    "image": "https://saventures.net/glen-million.jpg",
+    "description": "40% ABV, 1 L, Scotland"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "item": {
+    "@type": "Product",
+    "name": "Hunting Lodge Blended Scotch Whisky",
+    "brand": {
+     "@type": "Brand",
+     "name": "Hunting Lodge"
+    },
+    "category": "Blended Scotch Whisky",
+    "image": "https://saventures.net/hunting-lodge-scotch.jpg",
+    "description": "40% ABV, 700 ml, Scotland"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 4,
+   "item": {
+    "@type": "Product",
+    "name": "Maurice Black",
+    "brand": {
+     "@type": "Brand",
+     "name": "Maurice"
+    },
+    "category": "French Brandy",
+    "image": "https://saventures.net/maurice-black.jpg",
+    "description": "Pure grape French brandy, 40% ABV, 1 L"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 5,
+   "item": {
+    "@type": "Product",
+    "name": "Maurice Blue",
+    "brand": {
+     "@type": "Brand",
+     "name": "Maurice"
+    },
+    "category": "French VSOP Brandy",
+    "image": "https://saventures.net/maurice-blue.jpg",
+    "description": "Oak-matured VSOP, 42.8% ABV, 750 ml, France"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 6,
+   "item": {
+    "@type": "Product",
+    "name": "Hunting Lodge Premium Grain Vodka",
+    "brand": {
+     "@type": "Brand",
+     "name": "Hunting Lodge"
+    },
+    "category": "Vodka",
+    "image": "https://saventures.net/hunting-lodge-vodka.jpg",
+    "description": "40% ABV, 700 ml, France"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 7,
+   "item": {
+    "@type": "Product",
+    "name": "Hunting Lodge London Dry Gin",
+    "brand": {
+     "@type": "Brand",
+     "name": "Hunting Lodge"
+    },
+    "category": "London Dry Gin",
+    "image": "https://saventures.net/hunting-lodge-gin.jpg",
+    "description": "40% ABV, 700 ml"
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 8,
+   "item": {
+    "@type": "Product",
+    "name": "Amsterdam Navigator Extra Intense 8.0",
+    "brand": {
+     "@type": "Brand",
+     "name": "Amsterdam Navigator"
+    },
+    "category": "Strong Lager",
+    "image": "https://saventures.net/amsterdam-navigator.jpg",
+    "description": "8% ABV, 500 ml, the Netherlands"
+   }
+  }
+ ]
 }
 </script>
 <style>
@@ -106,10 +236,85 @@ a{color:#e2c07a}a:hover{color:#f6dfa8}
   #thumbs{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:10px!important}
   .thumb span.n{font-size:13px}
 }
-@media (prefers-reduced-motion:reduce){.gold,.track,.rise{animation:none}}
+/* ---------- Drama layer ---------- */
+body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+#top{position:relative;overflow:hidden}
+#dust{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+#top .wrap{position:relative;z-index:1}
+.beam{position:absolute;top:-10%;left:50%;width:46%;height:130%;z-index:0;pointer-events:none;background:linear-gradient(90deg,rgba(243,215,154,0),rgba(243,215,154,.13) 45%,rgba(255,241,201,.2) 50%,rgba(243,215,154,.13) 55%,rgba(243,215,154,0));transform:translateX(-160%) skewX(-18deg);filter:blur(6px);opacity:0;-webkit-mask-image:linear-gradient(180deg,transparent 8%,#000 30%,#000 70%,transparent 95%);mask-image:linear-gradient(180deg,transparent 8%,#000 30%,#000 70%,transparent 95%)}
+.js.entered .beam{animation:sav-beam 9s cubic-bezier(.45,0,.2,1) 1.4s infinite}
+@keyframes sav-beam{0%{transform:translateX(-170%) skewX(-18deg);opacity:0}12%{opacity:1}55%{opacity:1}70%,100%{transform:translateX(70%) skewX(-18deg);opacity:0}}
+/* headline: words rise out of the dark */
+.js #top .rise{animation:none}
+.js #top h1 .w{display:inline-block;opacity:0;transform:translateY(.45em);filter:blur(10px)}
+.js.entered #top h1 .w{animation:sav-word 1.3s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes sav-word{to{opacity:1;transform:none;filter:blur(0)}}
+.js #top .intro{opacity:0}
+.js.entered #top .intro{animation:sav-rise 1.2s cubic-bezier(.2,.7,.2,1) forwards}
+/* arches lift into the light */
+.js .arch{opacity:0;transform:translateY(80px)}
+.js.entered .arch{animation:sav-lift 1.6s cubic-bezier(.16,.8,.2,1) forwards}
+@keyframes sav-lift{to{opacity:1;transform:none}}
+.js.entered .arch.done{animation:none;opacity:1;transform:none}
+.js.entered .arch.done:hover{transform:translateY(-10px)}
+.arch-in{display:block;height:100%;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+/* collection spotlight: bottle comes up out of shadow with a glint */
+.sp-frame{position:relative;width:100%;height:100%;border-radius:999px 999px 0 0;overflow:hidden;border:1px solid rgba(201,161,90,.25)}
+.sp-frame::after{content:"";position:absolute;inset:-20% auto -20% -60%;width:40%;background:linear-gradient(90deg,transparent,rgba(255,241,201,.45),transparent);transform:skewX(-20deg);opacity:0;pointer-events:none}
+.sp-frame.glint::after{animation:sav-glint 1.1s ease-out .25s}
+@keyframes sav-glint{0%{left:-60%;opacity:0}20%{opacity:1}100%{left:130%;opacity:0}}
+#sp-img.swap{animation:sav-emerge .9s cubic-bezier(.2,.7,.2,1)}
+@keyframes sav-emerge{from{opacity:0;transform:scale(1.08);filter:brightness(.2)}to{opacity:1;transform:none;filter:none}}
+#sp-text.swap>*{animation:sav-rise .8s cubic-bezier(.2,.7,.2,1) both}
+#sp-text.swap>*:nth-child(2){animation-delay:.06s}#sp-text.swap>*:nth-child(3){animation-delay:.12s}#sp-text.swap>*:nth-child(4){animation-delay:.18s}#sp-text.swap>*:nth-child(5){animation-delay:.24s}
+/* section headings: a gold rule draws, then the line is revealed */
+.js .reveal{clip-path:inset(0 100% 0 0);transition:clip-path 1.4s cubic-bezier(.7,0,.2,1)}
+.js .reveal.on{clip-path:inset(0 0 0 0)}
+.js .eyebrow{position:relative}
+.js .eyebrow::after{content:"";display:block;margin-top:14px;height:1px;width:0;background:#c9a15a;transition:width 1.2s cubic-bezier(.7,0,.2,1)}
+.js .eyebrow.on::after{width:72px}
+.js #partner .eyebrow::after,.js .center .eyebrow::after{margin-left:auto;margin-right:auto}
+/* philosophy: words ignite one by one */
+.js .ignite>span{opacity:.12;transition:opacity 1s,text-shadow 1.4s}
+.js .ignite.on>span{opacity:1;text-shadow:0 0 38px rgba(243,215,154,.35)}
+.js .ignite.on>span:nth-child(3){transition-delay:.35s}.js .ignite.on>span:nth-child(5){transition-delay:.7s}.js .ignite.on>span:nth-child(7){transition-delay:1.05s}
+.js .ignite.on>span:nth-child(2),.js .ignite.on>span:nth-child(4),.js .ignite.on>span:nth-child(6){transition-delay:1.3s}
+/* market rows slide in from the left as you reach them */
+.js #markets>div{opacity:0;transform:translateX(-30px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
+.js #markets.on>div{opacity:1;transform:none}
+/* cursor light (desktop only) */
+#glow{position:fixed;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;pointer-events:none;z-index:1;background:radial-gradient(circle,rgba(201,161,90,.10),rgba(201,161,90,0) 65%);opacity:0;transition:opacity .6s}
+@media (hover:hover) and (pointer:fine){body.moving #glow{opacity:1}}
+/* trade enquiry form */
+.tform{margin-top:44px;text-align:left;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.tform label{display:flex;flex-direction:column;gap:8px}
+.tform .lb{font-family:Cinzel,serif;font-size:12px;letter-spacing:.2em;color:#c9a15a}
+.tform .full{grid-column:1/-1}
+.tform textarea.field{min-height:110px;padding:14px 18px;resize:vertical;font-family:Montserrat,sans-serif}
+.tform select.field{padding:0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;border:0}
+.chips legend{padding:0;margin-bottom:10px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid rgba(201,161,90,.4);color:#d9cfbd;font-size:14px;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.chip input:checked+span{background:#c9a15a;border-color:#c9a15a;color:#14100a}
+.chip input:focus-visible+span{outline:2px solid #e2c07a;outline-offset:2px}
+.ferr{grid-column:1/-1;margin:0;color:#f0b48a;font-size:14px}
+.factions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.fnote{grid-column:1/-1;margin:0;color:#a89e8a;font-size:13px}
+a:focus-visible,button:focus-visible{outline:2px solid #e2c07a;outline-offset:3px}
+@media (max-width:760px){.tform{grid-template-columns:1fr}.beam{width:90%}}
+@media (prefers-reduced-motion:reduce){
+  .gold,.track,.rise,.beam,#sp-img.swap,#sp-text.swap>*,.sp-frame.glint::after{animation:none!important}
+  .js #top h1 .w,.js #top .intro,.js .arch{opacity:1;transform:none;filter:none;animation:none!important}
+  .js .reveal{clip-path:none;transition:none}
+  .js .ignite>span,.js #markets>div{opacity:1;transform:none;transition:none}
+  #dust,#glow{display:none}
+}
 </style>
 </head>
 <body>
+<div id="glow" aria-hidden="true"></div>
 
 <div id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
   <div class="box"><div class="in">
@@ -142,12 +347,13 @@ a{color:#e2c07a}a:hover{color:#f6dfa8}
 
 <main>
 <section id="top" style="padding:72px 0 0;text-align:center;background:radial-gradient(ellipse 60% 55% at 50% 62%,rgba(201,161,90,.22),rgba(7,6,5,0) 70%)">
+  <canvas id="dust" aria-hidden="true"></canvas><div class="beam" aria-hidden="true"></div>
   <div class="wrap">
-    <div class="rise caps" style="display:flex;align-items:center;justify-content:center;gap:18px;font-size:13px;letter-spacing:.4em;color:#c9a15a">
+    <div class="rise caps intro" style="display:flex;align-items:center;justify-content:center;gap:18px;font-size:13px;letter-spacing:.4em;color:#c9a15a">
       <span class="hide-sm" style="display:block;width:64px;height:1px;background:#c9a15a"></span>IMPORTERS OF FINE SPIRITS<span class="hide-sm" style="display:block;width:64px;height:1px;background:#c9a15a"></span>
     </div>
     <h1 class="rise serif" style="margin:28px auto 0;max-width:1100px;font-weight:400;font-size:clamp(54px,8vw,112px);line-height:.98;letter-spacing:-.01em;color:#f6efe2">The art of <em class="gold" style="font-style:italic;font-weight:500">fine spirits</em>, delivered.</h1>
-    <p class="rise" style="margin:30px auto 0;max-width:620px;color:#c8bda9;font-size:18px;font-weight:300">Scotch from Scotland, brandy and vodka from France, lager from Holland — imported and distributed by SA Ventures Private Limited.</p>
+    <p class="rise intro" style="animation-delay:1.5s;margin:30px auto 0;max-width:620px;color:#c8bda9;font-size:18px;font-weight:300">Scotch from Scotland, brandy and vodka from France, lager from the Netherlands — imported and distributed by SA Ventures Private Limited.</p>
     <div id="arches" style="margin:72px auto 0;max-width:1240px;display:flex;justify-content:center;align-items:flex-end;gap:22px"></div>
   </div>
 </section>
@@ -158,18 +364,18 @@ a{color:#e2c07a}a:hover{color:#f6dfa8}
 
 <section id="collection" class="wrap" style="padding-top:128px;padding-bottom:112px">
   <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:32px">
-    <div><div class="eyebrow">I — THE COLLECTION</div><h2 class="h2">Eight bottles, <em>one standard.</em></h2></div>
+    <div><div class="eyebrow">I — THE COLLECTION</div><h2 class="h2 reveal">Eight bottles, <em>one standard.</em></h2></div>
     <p class="muted" style="margin:0;max-width:380px;font-size:15px">Select a bottle to read its tasting notes, then enquire on WhatsApp in one tap.</p>
   </div>
   <div style="margin-top:72px;display:flex;flex-wrap:wrap;gap:72px;align-items:center">
     <div style="flex:1 1 440px;min-width:0;display:flex;justify-content:center;background:radial-gradient(circle at 50% 55%,rgba(201,161,90,.25),rgba(7,6,5,0) 62%);padding:24px 0">
       <div style="width:400px;max-width:100%;aspect-ratio:400/560;border-radius:999px 999px 0 0;border:1px solid rgba(201,161,90,.6);padding:10px">
-        <div style="width:100%;height:100%;border-radius:999px 999px 0 0;overflow:hidden;border:1px solid rgba(201,161,90,.25)">
-          <img id="sp-img" src="/maurice-gold-77.jpg" alt="" width="400" height="560" style="display:block;width:100%;height:100%;object-fit:cover">
+        <div class="sp-frame" id="sp-frame">
+          <img id="sp-img" src="/maurice-gold-77.jpg" alt="Maurice Gold 77 bottle" width="400" height="560" style="display:block;width:100%;height:100%;object-fit:cover">
         </div>
       </div>
     </div>
-    <div style="flex:1 1 520px;min-width:0" aria-live="polite">
+    <div id="sp-text" style="flex:1 1 520px;min-width:0" aria-live="polite">
       <div class="caps" style="display:flex;align-items:center;gap:16px;font-size:13px;color:#c9a15a"><span id="sp-num"></span><span style="display:block;width:48px;height:1px;background:rgba(201,161,90,.6)"></span><span id="sp-cat"></span></div>
       <h3 id="sp-name" class="serif" style="margin:20px 0 0;font-weight:500;font-size:clamp(40px,5vw,64px);line-height:1.02;color:#f6efe2"></h3>
       <p id="sp-line" class="serif" style="margin:22px 0 0;max-width:560px;font-style:italic;font-size:24px;line-height:1.4;color:#d9c7a4"></p>
@@ -183,10 +389,10 @@ a{color:#e2c07a}a:hover{color:#f6dfa8}
   <div id="thumbs" style="margin-top:72px;display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:18px"></div>
 </section>
 
-<section style="padding:120px 0;text-align:center;background:#0e0c09;border-top:1px solid rgba(201,161,90,.25);border-bottom:1px solid rgba(201,161,90,.25)">
+<section class="center" style="padding:120px 0;text-align:center;background:#0e0c09;border-top:1px solid rgba(201,161,90,.25);border-bottom:1px solid rgba(201,161,90,.25)">
   <div class="wrap">
     <div class="eyebrow">OUR PHILOSOPHY</div>
-    <div class="serif" style="margin:28px auto 0;max-width:1200px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 40px;font-style:italic;font-size:clamp(46px,7vw,84px);line-height:1.1;color:#f6efe2">
+    <div class="serif ignite" style="margin:28px auto 0;max-width:1200px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 40px;font-style:italic;font-size:clamp(46px,7vw,84px);line-height:1.1;color:#f6efe2">
       <span>Quality</span><span class="gold" style="font-style:normal;font-size:32px">✦</span><span>Tradition</span><span class="gold" style="font-style:normal;font-size:32px">✦</span><span>Passion</span><span class="gold" style="font-style:normal;font-size:32px">✦</span><span>Trust</span>
     </div>
     <p class="muted" style="margin:36px auto 0;max-width:640px;font-size:17px;font-weight:300">A trusted bridge between globally recognised distilleries and the markets that appreciate them.</p>
@@ -195,7 +401,7 @@ a{color:#e2c07a}a:hover{color:#f6dfa8}
 
 <section id="reach" class="wrap" style="padding-top:128px;padding-bottom:128px">
   <div class="eyebrow">II — OUR REACH</div>
-  <h2 class="h2" style="max-width:900px">Six markets, <em>three continents.</em></h2>
+  <h2 class="h2 reveal" style="max-width:900px">Six markets, <em>across Asia and Australia.</em></h2>
   <div id="markets" style="margin-top:64px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));column-gap:72px"></div>
   <p class="muted" style="margin:28px 0 0;font-size:14px">Channels: retail chains · HORECA · duty free · government tenders · exclusive distributors · modern trade</p>
 </section>
@@ -203,7 +409,7 @@ a{color:#e2c07a}a:hover{color:#f6dfa8}
 <section id="find" style="background:#0e0c09;border-top:1px solid rgba(201,161,90,.25)">
   <div class="wrap" style="padding-top:128px;padding-bottom:112px">
     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:32px">
-      <div><div class="eyebrow">III — WHERE TO FIND US</div><h2 class="h2"><span class="gold" id="total-shops">96</span> shops across <em><span id="total-districts">26</span> districts</em></h2></div>
+      <div><div class="eyebrow">III — WHERE TO FIND US</div><h2 class="h2 reveal"><span class="gold" id="total-shops">96</span> shops across <em><span id="total-districts">26</span> districts</em></h2></div>
       <p class="muted" style="margin:0;max-width:380px;font-size:15px">Find SA Ventures bottles at TASMAC shops across Tamil Nadu. Stock moves fast, so message us to confirm before you visit.</p>
     </div>
     <div id="dchips" style="margin-top:56px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:rgba(201,161,90,.22);border:1px solid rgba(201,161,90,.22)"></div>
@@ -228,12 +434,36 @@ a{color:#e2c07a}a:hover{color:#f6dfa8}
   <div style="max-width:980px;margin:0 auto;border:1px solid rgba(201,161,90,.55);padding:10px">
     <div style="border:1px solid rgba(201,161,90,.25);padding:clamp(48px,8vw,80px) clamp(22px,5vw,48px);text-align:center">
       <div class="eyebrow">IV — PARTNER WITH US</div>
-      <h2 class="h2" style="margin-top:20px;font-size:clamp(40px,5.5vw,64px);line-height:1.05">Bring the collection <em class="gold">to your market.</em></h2>
+      <h2 class="h2 reveal" style="margin-top:20px;font-size:clamp(40px,5.5vw,64px);line-height:1.05">Bring the collection <em class="gold">to your market.</em></h2>
       <p style="margin:24px auto 0;max-width:560px;color:#c8bda9;font-size:17px;font-weight:300">Retailers, distributors, government buyers and hospitality partners — we are building exclusive territory partnerships across India and abroad.</p>
       <div style="margin-top:40px;display:flex;flex-wrap:wrap;justify-content:center;gap:16px">
         <a class="btn-gold" href="https://wa.me/919677882776?text=Hello%20SA%20Ventures%2C%20I%20would%20like%20to%20discuss%20a%20distribution%20partnership." target="_blank" rel="noopener">MESSAGE ON WHATSAPP</a>
         <a class="btn-line" href="tel:+919677882776">+91 96778 82776</a>
       </div>
+      <form id="tform" class="tform" novalidate aria-labelledby="tform-title">
+        <h3 id="tform-title" class="serif full" style="margin:0;font-weight:400;font-size:32px;line-height:1.15;color:#f6efe2;text-align:center">Or send us the details and we'll come back with prices and availability.</h3>
+        <label><span class="lb">YOUR NAME</span><input class="field" name="name" autocomplete="name" required></label>
+        <label><span class="lb">BUSINESS NAME</span><input class="field" name="biz" autocomplete="organization" required></label>
+        <label><span class="lb">YOU ARE A</span>
+          <select class="field" name="type">
+            <option>Bar, restaurant or hotel (FL2 / FL3)</option>
+            <option>Retailer</option>
+            <option>Distributor</option>
+            <option>Government or institutional buyer</option>
+            <option>Duty free or travel retail</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label><span class="lb">CITY OR MARKET</span><input class="field" name="city" autocomplete="address-level2" placeholder="e.g. Chennai, Kochi, Dubai"></label>
+        <fieldset class="chips full" id="tform-products"><legend class="lb">PRODUCTS YOU'RE INTERESTED IN</legend></fieldset>
+        <label class="full"><span class="lb">ANYTHING ELSE (VOLUMES, TIMING, QUESTIONS)</span><textarea class="field" name="msg" rows="4"></textarea></label>
+        <p id="tform-err" class="ferr" role="alert" hidden></p>
+        <div class="factions">
+          <button type="submit" class="btn-gold" data-via="wa">SEND ON WHATSAPP</button>
+          <button type="submit" class="btn-line" data-via="mail">SEND BY EMAIL</button>
+        </div>
+        <p class="fnote">Your message opens in WhatsApp or your email app with these details filled in, ready for you to send. Nothing is stored on this website.</p>
+      </form>
       <div style="margin-top:40px;padding-top:32px;border-top:1px solid rgba(201,161,90,.25);display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px">
         <div><div class="caps" style="font-size:11px;color:#c9a15a">EMAIL</div><a href="mailto:saventures.co@gmail.com" style="display:inline-block;margin-top:8px;color:#f6efe2;font-size:15px;text-decoration:none">saventures.co@gmail.com</a></div>
         <div><div class="caps" style="font-size:11px;color:#c9a15a">REGISTERED OFFICE</div><div style="margin-top:8px;color:#f6efe2;font-size:15px;line-height:1.5">715-A, 7th Floor, Spencer Plaza, Mount Road, Anna Salai, Chennai 600 002</div></div>
@@ -266,11 +496,12 @@ a{color:#e2c07a}a:hover{color:#f6dfa8}
   var gate = document.getElementById('gate');
   var ok = false;
   try { ok = sessionStorage.getItem('sav_age_v2') === 'ok'; } catch (e) {}
-  if (ok) { gate.style.display = 'none'; } else { document.body.style.overflow = 'hidden'; }
+  var ROOT = document.documentElement;
+  if (ok) { gate.style.display = 'none'; ROOT.classList.add('entered'); } else { document.body.style.overflow = 'hidden'; }
   document.getElementById('gate-yes').addEventListener('click', function () {
     try { sessionStorage.setItem('sav_age_v2', 'ok'); } catch (e) {}
     gate.style.opacity = '0'; document.body.style.overflow = '';
-    setTimeout(function () { gate.style.display = 'none'; }, 400);
+    setTimeout(function () { gate.style.display = 'none'; ROOT.classList.add('entered'); }, 400);
   });
   document.getElementById('gate-no').addEventListener('click', function () {
     document.getElementById('gate-actions').hidden = true;
@@ -287,19 +518,22 @@ a{color:#e2c07a}a:hover{color:#f6dfa8}
   var P = [
     { name: 'Maurice Gold 77', short: 'Maurice Gold 77', cat: 'BLENDED SCOTCH', specs: '40% ABV · 1 L · SCOTLAND', line: 'A well-balanced blend of selected malt and grain whiskies, smooth yet expressive.', notes: [['NOSE', 'Light malt, caramel, subtle oak'], ['PALATE', 'Smooth vanilla, gentle spice'], ['FINISH', 'Clean, balanced, medium length']], img: 'maurice-gold-77.jpg' },
     { name: 'Glen Million Reserve', short: 'Glen Million', cat: 'BLENDED SCOTCH', specs: '40% ABV · 1 L · SCOTLAND', line: 'Refined smoothness with balanced malt complexity, made for the premium shelf.', notes: [['NOSE', 'Honey, oak'], ['PALATE', 'Smooth grain sweetness'], ['FINISH', 'Gentle warmth']], img: 'glen-million.jpg' },
-    { name: 'Hunting Lodge Blended Scotch', short: 'Hunting Lodge Scotch', cat: 'BLENDED SCOTCH', specs: '40% ABV · SCOTLAND', line: 'A heritage-inspired Scotch with classic oak character and easy drinkability.', notes: [['CHARACTER', 'Classic oak'], ['STYLE', 'Smooth, easy drinking'], ['ORIGIN', 'Scotland']], img: 'hunting-lodge-scotch.jpg' },
+    { name: 'Hunting Lodge Blended Scotch', short: 'Hunting Lodge Scotch', cat: 'BLENDED SCOTCH', specs: '40% ABV · 700 ML · SCOTLAND', line: 'A heritage-inspired Scotch with classic oak character and easy drinkability.', notes: [['CHARACTER', 'Classic oak'], ['STYLE', 'Smooth, easy drinking'], ['ORIGIN', 'Scotland']], img: 'hunting-lodge-scotch.jpg' },
     { name: 'Maurice Black', short: 'Maurice Black', cat: 'FRENCH VSOP BRANDY', specs: '40% ABV · 1 L · FRANCE', line: 'Pure grape French brandy, matured in oak for a deep amber colour and velvet finish.', notes: [['NOSE', 'Dried fruit, toasted oak, vanilla'], ['PALATE', 'Smooth, warm, balanced sweetness'], ['FINISH', 'Long, elegant, lingering oak']], img: 'maurice-black.jpg' },
     { name: 'Maurice Blue', short: 'Maurice Blue', cat: 'FRENCH VSOP BRANDY', specs: '42.8% ABV · 750 ML · FRANCE', line: 'An oak-matured VSOP, bottled in midnight blue for the premium table.', notes: [['AGE', 'VSOP'], ['MATURED', 'In oak casks'], ['ORIGIN', 'Produced in France']], img: 'maurice-blue.jpg' },
-    { name: 'Hunting Lodge Premium Grain Vodka', short: 'Hunting Lodge Vodka', cat: 'PREMIUM VODKA', specs: '40% ABV · 1 L · FRANCE', line: 'Distilled four times from premium grain for exceptional purity.', notes: [['PROFILE', 'Clean, neutral'], ['TEXTURE', 'Crisp, exceptionally smooth'], ['DISTILLED', 'Four times']], img: 'hunting-lodge-vodka.jpg' },
+    { name: 'Hunting Lodge Premium Grain Vodka', short: 'Hunting Lodge Vodka', cat: 'PREMIUM VODKA', specs: '40% ABV · 700 ML · FRANCE', line: 'Distilled four times from premium grain for exceptional purity.', notes: [['PROFILE', 'Clean, neutral'], ['TEXTURE', 'Crisp, exceptionally smooth'], ['DISTILLED', 'Four times']], img: 'hunting-lodge-vodka.jpg' },
     { name: 'Hunting Lodge London Dry Gin', short: 'Hunting Lodge Gin', cat: 'LONDON DRY GIN', specs: '40% ABV · 700 ML', line: 'A classic juniper-led London Dry, made to an original recipe.', notes: [['NOSE', 'Juniper, citrus peel'], ['PALATE', 'Dry botanical spice'], ['FINISH', 'Clean and crisp']], img: 'hunting-lodge-gin.jpg' },
-    { name: 'Amsterdam Navigator Extra Intense 8.0', short: 'Amsterdam Navigator', cat: 'STRONG LAGER', specs: '8% ABV · HOLLAND', line: 'A bold, full-bodied strong lager brewed in Holland.', notes: [['STYLE', 'Strong lager'], ['CHARACTER', 'Bold, smooth drinking'], ['ORIGIN', 'Brewed in Holland']], img: 'amsterdam-navigator.jpg' }
+    { name: 'Amsterdam Navigator Extra Intense 8.0', short: 'Amsterdam Navigator', cat: 'STRONG LAGER', specs: '8% ABV · 500 ML · NETHERLANDS', line: 'A bold, full-bodied strong lager brewed in the Netherlands.', notes: [['STYLE', 'Strong lager'], ['CHARACTER', 'Bold, smooth drinking'], ['ORIGIN', 'Brewed in the Netherlands']], img: 'amsterdam-navigator.jpg' }
   ];
 
   var arches = document.getElementById('arches');
   [[6, 380], [1, 470], [3, 560], [0, 470], [5, 380]].forEach(function (a, i) {
     var p = P[a[0]];
-    var link = el('a', { href: '#collection', 'class': 'arch' + (i === 0 || i === 4 ? ' hide-sm' : ''), style: 'height:' + a[1] + 'px', 'data-pick': a[0] });
-    link.appendChild(el('img', { src: '/' + p.img, alt: p.name, loading: 'lazy' }));
+    var link = el('a', { href: '#collection', 'class': 'arch' + (i === 0 || i === 4 ? ' hide-sm' : ''), style: 'height:' + a[1] + 'px;animation-delay:' + (0.9 + [0.5, 0.25, 0, 0.25, 0.5][i]) + 's', 'data-pick': a[0], 'data-depth': [14, 24, 34, 24, 14][i], 'aria-label': 'See ' + p.name + ' in the collection' });
+    var inner = el('span', { 'class': 'arch-in' });
+    inner.appendChild(el('img', { src: '/' + p.img, alt: p.name, loading: i === 2 ? 'eager' : 'lazy' }));
+    link.appendChild(inner);
+    link.addEventListener('animationend', function () { link.classList.add('done'); });
     arches.appendChild(link);
   });
 
@@ -315,8 +549,14 @@ a{color:#e2c07a}a:hover{color:#f6dfa8}
     b.addEventListener('click', function () { select(i); });
     thumbs.appendChild(b);
   });
+  var firstPick = true;
   function select(i) {
     var p = P[i];
+    if (!firstPick) {
+      ['sp-img', 'sp-text'].forEach(function (id) { var n = document.getElementById(id); n.classList.remove('swap'); void n.offsetWidth; n.classList.add('swap'); });
+      var fr = document.getElementById('sp-frame'); fr.classList.remove('glint'); void fr.offsetWidth; fr.classList.add('glint');
+    }
+    firstPick = false;
     var img = document.getElementById('sp-img'); img.src = '/' + p.img; img.alt = p.name + ' bottle';
     document.getElementById('sp-num').textContent = '0' + (i + 1) + ' / 08';
     document.getElementById('sp-cat').textContent = p.cat;
@@ -480,6 +720,108 @@ a{color:#e2c07a}a:hover{color:#f6dfa8}
     sel.value = state.district;
     Array.prototype.forEach.call(chipsEl.children, function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-d') === state.district ? 'true' : 'false'); });
   }
+
+  // ---------- Drama layer ----------
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Headline words rise out of the dark one after another
+  var h1 = document.querySelector('#top h1'), k = 0;
+  Array.prototype.slice.call(h1.childNodes).forEach(function (n) {
+    if (n.nodeType === 3) {
+      var frag = document.createDocumentFragment();
+      n.textContent.split(/(\s+)/).forEach(function (w) {
+        if (!w) return;
+        if (/^\s+$/.test(w)) { frag.appendChild(document.createTextNode(w)); return; }
+        var sp = el('span', { 'class': 'w', style: 'animation-delay:' + (0.15 + k++ * 0.14) + 's' }); sp.textContent = w; frag.appendChild(sp);
+      });
+      h1.replaceChild(frag, n);
+    } else { n.classList.add('w'); n.style.animationDelay = (0.15 + k++ * 0.14 + 0.1) + 's'; }
+  });
+
+  // Reveal headings, rules, philosophy words, markets and counters as they reach the screen
+  function countUp(node) {
+    var end = +node.textContent; if (still || !end) return;
+    var t0 = null;
+    (function step(t) { if (!t0) t0 = t; var f = Math.min((t - t0) / 1600, 1); node.textContent = Math.round(end * (1 - Math.pow(1 - f, 3))); if (f < 1) requestAnimationFrame(step); })(performance.now());
+  }
+  var watched = document.querySelectorAll('.reveal, .eyebrow, .ignite, #markets, #total-shops');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        e.target.classList.add('on');
+        if (e.target.id === 'total-shops') { countUp(e.target); countUp(document.getElementById('total-districts')); }
+        io.unobserve(e.target);
+      });
+    }, { threshold: 0.15 });
+    Array.prototype.forEach.call(watched, function (n) { io.observe(n); });
+  } else { Array.prototype.forEach.call(watched, function (n) { n.classList.add('on'); }); }
+  Array.prototype.forEach.call(document.querySelectorAll('#markets>div'), function (d, j) { d.style.transitionDelay = (j * 0.12) + 's'; });
+
+  if (!still) {
+    // Gold dust drifting through the hero light
+    var cv = document.getElementById('dust'), cx = cv.getContext('2d'), hero = document.getElementById('top');
+    var W, H, motes = [], heroOn = true, dpr = Math.min(window.devicePixelRatio || 1, 2);
+    function size() { W = hero.offsetWidth; H = hero.offsetHeight; cv.width = W * dpr; cv.height = H * dpr; cx.setTransform(dpr, 0, 0, dpr, 0, 0); }
+    size(); window.addEventListener('resize', size);
+    var N = W < 760 ? 34 : 70;
+    for (var m = 0; m < N; m++) motes.push({ x: Math.random() * W, y: Math.random() * H, r: Math.random() * 1.6 + 0.4, vy: -(Math.random() * 0.25 + 0.06), vx: (Math.random() - 0.5) * 0.15, a: Math.random() * 0.6 + 0.2, tw: Math.random() * 6.28 });
+    function drawDust() {
+      if (heroOn) {
+        cx.clearRect(0, 0, W, H);
+        motes.forEach(function (d) {
+          d.y += d.vy; d.x += d.vx; d.tw += 0.02;
+          if (d.y < -5) { d.y = H + 5; d.x = Math.random() * W; }
+          cx.globalAlpha = d.a * (0.6 + 0.4 * Math.sin(d.tw));
+          cx.fillStyle = '#f3d79a'; cx.beginPath(); cx.arc(d.x, d.y, d.r, 0, 6.283); cx.fill();
+        });
+      }
+      requestAnimationFrame(drawDust);
+    }
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { heroOn = es[0].isIntersecting; }).observe(hero);
+    requestAnimationFrame(drawDust);
+
+    // Arches drift with the mouse, and a soft light follows the cursor
+    var fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+    if (fine) {
+      var glow = document.getElementById('glow'), ins = document.querySelectorAll('.arch-in');
+      window.addEventListener('mousemove', function (e) {
+        document.body.classList.add('moving');
+        glow.style.transform = 'translate(' + e.clientX + 'px,' + e.clientY + 'px)';
+        if (heroOn) {
+          var dx = e.clientX / window.innerWidth - 0.5, dy = e.clientY / window.innerHeight - 0.5;
+          Array.prototype.forEach.call(ins, function (n) { var dp = +n.parentNode.getAttribute('data-depth'); n.style.transform = 'translate(' + (-dx * dp) + 'px,' + (-dy * dp * 0.6) + 'px)'; });
+        }
+      }, { passive: true });
+    }
+  }
+
+  // ---------- Trade enquiry form ----------
+  var fp = document.getElementById('tform-products');
+  P.forEach(function (p) {
+    var lab = el('label', { 'class': 'chip' });
+    lab.innerHTML = '<input type="checkbox" name="prod" value="' + esc(p.name) + '"><span>' + esc(p.short) + '</span>';
+    fp.appendChild(lab);
+  });
+  var form = document.getElementById('tform'), ferr = document.getElementById('tform-err'), via = 'wa';
+  Array.prototype.forEach.call(form.querySelectorAll('[data-via]'), function (b) { b.addEventListener('click', function () { via = b.getAttribute('data-via'); }); });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = form.elements, missing = [];
+    if (!f.name.value.trim()) missing.push('your name');
+    if (!f.biz.value.trim()) missing.push('your business name');
+    if (missing.length) { ferr.textContent = 'Add ' + missing.join(' and ') + ' so we know who to reply to.'; ferr.hidden = false; (f.name.value.trim() ? f.biz : f.name).focus(); return; }
+    ferr.hidden = true;
+    var prods = Array.prototype.filter.call(form.querySelectorAll('input[name=prod]'), function (c) { return c.checked; }).map(function (c) { return c.value; });
+    var lines = ['Trade enquiry from saventures.net', '', 'Name: ' + f.name.value.trim(), 'Business: ' + f.biz.value.trim(), 'Type: ' + f.type.value];
+    if (f.city.value.trim()) lines.push('City or market: ' + f.city.value.trim());
+    if (prods.length) lines.push('Interested in: ' + prods.join(', '));
+    if (f.msg.value.trim()) lines.push('', f.msg.value.trim());
+    var body = lines.join('\n');
+    if (via === 'mail') { location.href = 'mailto:saventures.co@gmail.com?subject=' + encodeURIComponent('Trade enquiry: ' + f.biz.value.trim()) + '&body=' + encodeURIComponent(body); }
+    else { window.open(WA + encodeURIComponent(body), '_blank', 'noopener'); }
+  });
+
   render();
 })();
 </script>
